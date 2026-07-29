@@ -27,8 +27,7 @@ This project presents an interactive Netflix Content Analytics Dashboard built i
 
 ## 📊 Dashboard Preview
 
-> *(The dashboard screenshot will appear here after we add the image.)*
-
+![Netflix Dashboard](Netflix_Dashboard.png)
 ---
 
 ## 📈 Key Insights
